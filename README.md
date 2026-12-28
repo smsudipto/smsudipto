@@ -29,3 +29,17 @@
 <img src="./header.jpg" width="100%" alt="Sudipto Mandal Developer Banner" />
 
 </div>
+
+---
+
+## 👋 About Me
+
+```yaml
+name:       Sudipto Mandal
+role:       Full Stack Web Developer
+location:   Bangladesh
+education:  B.Sc. in Software Engineering, BUBT
+interests:  Web Development, Problem Solving, Software Engineering
+currently:  Building Modern Web Applications
+goal:       Becoming a Professional Software Engineer
+```
