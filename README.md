@@ -115,3 +115,87 @@ goal:       Becoming a Professional Software Engineer
 
 - **2nd Runner-Up – 3D Racing Car Game (SDP 300)** | Tech Fusion Fest 2025, BUBT – Idea Pitching & Project Showcasing.
 - **Certificate of Participation – Software Development Competition (CSE 200)** | Brainstorming Week 2024, Department of CSE, BUBT.
+
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=smsudipto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smsudipto&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=smsudipto&theme=tokyonight&hide_border=true" width="65%" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=smsudipto&theme=algolia&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=smsudipto&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## ✨ How I Work
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🛠️ Practical & Focused
+
+I believe in learning by building real-world projects and solving practical problems through code.
+
+</td>
+<td align="center" width="33%">
+
+### 🚀 Continuous Learning
+
+I continuously explore new technologies, improve my development skills, and learn from every project.
+
+</td>
+<td align="center" width="33%">
+
+### 🎯 Problem Solving
+
+I focus on writing clean code, debugging effectively, and building reliable web applications.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://sudiptoprotfoloi.netlify.app">
+<img src="https://img.shields.io/badge/WEBSITE-Visit_My_Portfolio-00BCD4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:sudiptomandolsm@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/feed/foryou/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/smsudipto">
+<img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+⭐ *Thanks for visiting my GitHub Profile!*
+
+<br/>
+
+<img src="./graphics.svg" width="100%" alt="Footer Wave" />
+
+</div>
+
