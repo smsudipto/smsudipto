@@ -43,3 +43,33 @@ interests:  Web Development, Problem Solving, Software Engineering
 currently:  Building Modern Web Applications
 goal:       Becoming a Professional Software Engineer
 ```
+
+
+---
+
+<h2 align="left">🛠️ Tech Stack</h2>
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,php" />
+
+### Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=django,react,laravel" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
+
