@@ -47,17 +47,20 @@ goal:       Becoming a Professional Software Engineer
 
 ---
 
+
+---
+
 <h2 align="left">🛠️ Tech Stack</h2>
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,php" />
+<img src="https://skillicons.dev/icons?i=python,js,c,cpp" />
 
 ### Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=django,react,laravel" />
+<img src="https://skillicons.dev/icons?i=django,react" />
 
 ### Frontend Development
 
@@ -72,4 +75,5 @@ goal:       Becoming a Professional Software Engineer
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
+
 
