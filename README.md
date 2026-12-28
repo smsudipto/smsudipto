@@ -77,3 +77,41 @@ goal:       Becoming a Professional Software Engineer
 </div>
 
 
+
+---
+
+## 💼 Practical Training Experience
+
+**Full Stack Web Developer (Trainee)**
+
+**Ostad | January 2026 – December 2026**
+
+- Developed multiple full-stack web applications through hands-on training and practical projects.
+- Worked on frontend and backend development, database integration, and REST API implementation.
+- Built responsive web applications and implemented essential application features.
+- Practiced debugging, testing, version control, and project deployment.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Science (B.Sc.) in Computer Science & Engineering**
+
+**Bangladesh University of Business and Technology (BUBT)**
+
+- **Major:** Software Engineering
+- **Study Period:** 2023 – 2026
+
+---
+
+## 📜 Certifications & Achievements
+
+### Certifications & Training
+
+- Full Stack Web Development with Python, Django, React & AI – Ostad
+- Basic English & Spoken Zoom Live Course – NiRJHAR EDUCATION
+
+### Achievements & Participation
+
+- **2nd Runner-Up – 3D Racing Car Game (SDP 300)** | Tech Fusion Fest 2025, BUBT – Idea Pitching & Project Showcasing.
+- **Certificate of Participation – Software Development Competition (CSE 200)** | Brainstorming Week 2024, Department of CSE, BUBT.
